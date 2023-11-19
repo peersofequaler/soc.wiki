@@ -10,4 +10,4 @@
 |上一级自治单元|superior unit|
 |下一级自治单元|subordinate unit|
 |单元树|unit tree|
-|票权|voting power|
+|票权|voting power|一人一票，下属有多少人，就有多少票权数。|
